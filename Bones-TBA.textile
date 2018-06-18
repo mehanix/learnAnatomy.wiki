@@ -9,7 +9,7 @@ Cranial bones DONE
 * Sphenoid bone (sometimes counted as facial)
 * Ethmoid bone (sometimes counted as facial)
 
-Facial bones (14)
+Facial bones (14) DONE
 * Nasal bones (2)
 * Maxillae (upper jaw) (2)
 * Lacrimal bone (2)
