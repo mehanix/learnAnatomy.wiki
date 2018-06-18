@@ -1,0 +1,27 @@
+*Hi!* 
+Maybe this'll turn into a proper wiki one day, but for now it's just a list of the bones i still need to add:
+
+Cranial bones DONE
+* Occipital bone
+* Parietal bones (2)
+* Frontal bone
+* Temporal bones (2)
+* Sphenoid bone (sometimes counted as facial)
+* Ethmoid bone (sometimes counted as facial)
+
+Facial bones (14)
+* Nasal bones (2)
+* Maxillae (upper jaw) (2)
+* Lacrimal bone (2)
+* Zygomatic bone (2)
+* Palatine bone (2)
+* Inferior nasal concha (2)
+* Vomer
+* Mandible (lower jaw)
+* Hyoid bone (not connected to any other bone)
+
+probably not adding these:
+* Middle ears (6)
+* Malleus (2)
+* Incus (2)
+* Stapes (2)
